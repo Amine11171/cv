@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="clair">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV Amine Aouici, étudiant en Systèmes & Réseaux à l'ESGI : projets, compétences et expériences.">
+  <title>Amine Aouici – CV Systèmes & Réseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="barre-actions">
+    <button id="bouton-theme" type="button" aria-label="Changer de thème" title="Thème clair / sombre">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+    <button id="bouton-imprimer" type="button" title="Télécharger en PDF">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3h2zM5 19h14v2H5z"/></svg>
+      <span>PDF</span>
+    </button>
+  </div>
+
+  <main class="cv">
+    <!-- Colonne de gauche -->
+    <aside class="cote">
+      <div id="photo" class="photo"></div>
+
+      <section>
+        <h2>Contact</h2>
+        <ul id="contact" class="contact"></ul>
+      </section>
+
+      <section>
+        <h2>Compétences</h2>
+        <div id="competences"></div>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <div id="certifications"></div>
+      </section>
+
+      <section>
+        <h2>Langues</h2>
+        <div id="langues"></div>
+      </section>
+
+      <section>
+        <h2>Savoir-être</h2>
+        <div id="savoir-etre"></div>
+      </section>
+
+      <section>
+        <h2>Centres d’intérêt</h2>
+        <div id="interets" class="interets"></div>
+      </section>
+    </aside>
+
+    <!-- Colonne principale -->
+    <div class="principal">
+      <header class="entete">
+        <h1 id="nom"></h1>
+        <p id="titre" class="titre"></p>
+        <p id="recherche" class="recherche"></p>
+      </header>
+
+      <section>
+        <h2>Formation</h2>
+        <div id="formations" class="frise"></div>
+      </section>
+
+      <section>
+        <div class="titre-avec-filtres">
+          <h2>Projets</h2>
+          <div id="filtres" class="filtres" role="group" aria-label="Filtrer les projets"></div>
+        </div>
+        <div id="projets" class="frise"></div>
+      </section>
+
+      <section>
+        <h2>Expérience professionnelle</h2>
+        <div id="experiences" class="frise"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pied">© <span id="annee"></span> Amine Aouici · CV en HTML, CSS et JavaScript</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
