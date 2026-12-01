@@ -94,6 +94,13 @@ const CV = {
       details: ["EC2 + Apache, RDS MySQL, compte IAM en lecture seule S3, purge S3 automatique"],
     },
     {
+      titre: "Jeu en C – Babyfoot Miniature",
+      cadre: "ESGI",
+      dates: "2026",
+      tags: ["C"],
+      details: ["Jeu dans le terminal : saisie clavier en temps réel (termios), affichage ANSI, IA du boss"],
+    },
+    {
       titre: "Fight World Arena – site web de A à Z",
       cadre: "Projet annuel ESGI",
       dates: "2025",
